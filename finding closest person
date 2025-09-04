@@ -1,0 +1,11 @@
+class Solution(object):
+    def findClosest(self, x, y, z):
+        dx = abs(x - z)
+        dy = abs(y - z)
+
+        if dx < dy:
+            return 1
+        elif dy < dx:
+            return 2
+        else:
+            return 0
